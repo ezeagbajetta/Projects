@@ -1,5 +1,5 @@
-# Projects
 # Energy Consumption Optimization in Telecom Sites
+
 # Project Overview
 This project reflects real-world telecom tower energy management challenges commonly faced by telecom infrastructure providers.
 
@@ -76,6 +76,18 @@ Lower operational expenditure
 Improve sustainability performance
 
 Optimize power source planning for tower infrastructure
+
+# Business Recommendations
+
+Target High-Cost Sites – Prioritize the top 15% of sites driving the highest energy costs for optimization.
+
+Increase Renewable Energy Adoption – Deploy solar or hybrid systems to reduce diesel dependency, especially in regions with <8 hours grid availability.
+
+Improve Grid Dependency Planning – Schedule generator use efficiently using predictive energy demand.
+
+Implement Continuous Energy Monitoring – Maintain Power BI dashboards with alerts for high-cost sites.
+
+Support Strategic Decision-Making – Use insights to plan capital allocation for energy infrastructure upgrades and CO₂ reduction.
 
 # Dataset
 
