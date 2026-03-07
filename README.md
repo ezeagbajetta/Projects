@@ -1,1 +1,49 @@
 # Projects
+# Energy Consumption Optimization in Telecom Sites
+# Project Overview
+This project reflects real-world telecom tower energy management challenges commonly faced by telecom infrastructure providers.
+This project analyzes energy consumption patterns across telecom tower sites in Nigeria to identify cost inefficiencies, optimize energy mix, and reduce diesel dependency.
+Telecom tower operations rely heavily on diesel generators due to inconsistent grid power, which significantly increases operational costs and carbon emissions. Using Excel, SQL, and Power BI, this analysis identifies high-cost sites, evaluates the impact of grid availability, and highlights opportunities for solar and hybrid energy optimization.
+This project is particularly relevant for telecommunications infrastructure companies, energy operations teams, and business analysts focused on operational efficiency and sustainability.
+
+# Business Problem
+Telecom tower companies spend millions annually on diesel fuel due to unreliable grid power.
+# Key questions addressed:
+Which telecom sites have the highest energy costs?
+How does grid availability impact energy cost per site?
+Which sites are overly dependent on diesel generators?
+How much cost reduction could be achieved through solar or hybrid energy adoption?
+
+# Tools & Technologies
+Excel – Data cleaning, feature engineering, exploratory analysis
+SQL – Business queries and operational analytics
+Power BI – Interactive dashboards and forecasting
+# Key Analysis
+# The project evaluates:
+Energy cost distribution across telecom sites
+Diesel vs solar energy usage
+Impact of grid power availability on operational cost
+High-cost outlier sites requiring optimization
+Energy demand trends and short-term forecasts
+
+# Dashboard Highlights
+# Power BI dashboards provide:
+Energy Cost Overview – Total cost, cost per site, and emissions
+Diesel vs Solar Analysis – Energy source mix across regions
+High-Cost Site Detection – Outlier identification using cost per kWh
+Energy Demand Forecasting – Predictive analysis of future consumption
+
+# Key Insights
+Sites with less than 8 hours of grid availability show 35–50% higher energy costs.
+Hybrid and solar-assisted sites reduce diesel consumption by up to 40%.
+15% of telecom sites account for nearly 45% of total energy costs, indicating strong opportunities for targeted optimization.
+
+# Business Impact
+This analysis demonstrates how data-driven energy management can help telecom operators:
+Reduce diesel dependency
+Lower operational expenditure
+Improve sustainability performance
+Optimize power source planning for tower infrastructure
+
+# Dataset
+Telecom Tower Energy Consumption Dataset (Public dataset from Hugging Face).
