@@ -2,16 +2,25 @@
 # Energy Consumption Optimization in Telecom Sites
 # Project Overview
 This project reflects real-world telecom tower energy management challenges commonly faced by telecom infrastructure providers.
+
 This project analyzes energy consumption patterns across telecom tower sites in Nigeria to identify cost inefficiencies, optimize energy mix, and reduce diesel dependency.
+
 Telecom tower operations rely heavily on diesel generators due to inconsistent grid power, which significantly increases operational costs and carbon emissions. Using Excel, SQL, and Power BI, this analysis identifies high-cost sites, evaluates the impact of grid availability, and highlights opportunities for solar and hybrid energy optimization.
+
 This project is particularly relevant for telecommunications infrastructure companies, energy operations teams, and business analysts focused on operational efficiency and sustainability.
 
 # Business Problem
+
 Telecom tower companies spend millions annually on diesel fuel due to unreliable grid power.
+
 # Key questions addressed:
+
 Which telecom sites have the highest energy costs?
+
 How does grid availability impact energy cost per site?
+
 Which sites are overly dependent on diesel generators?
+
 How much cost reduction could be achieved through solar or hybrid energy adoption?
 
 # Tools & Technologies
