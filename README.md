@@ -97,8 +97,8 @@ Telecom Tower Energy Consumption Dataset (Public dataset from Hugging Face).
 # telecom-energy-optimization
 # [README.md](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/README.md)
 # data
-      [telecom_energy_raw.csv](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/e4cd31171c7a65ce1cd16dac3483d51b719b6e26/tower_energy_consumption_records_rawfile.csv)
-      [telecom_energy_cleaned.xlsx](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/41fc0ac45d2220ae29d1621c3934ea96ea31d0fd/tower_energy_consumption_records_%20cleaned%20file.xlsx)
+      #[telecom_energy_raw.csv](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/e4cd31171c7a65ce1cd16dac3483d51b719b6e26/tower_energy_consumption_records_rawfile.csv)
+      #[telecom_energy_cleaned.xlsx](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/41fc0ac45d2220ae29d1621c3934ea96ea31d0fd/tower_energy_consumption_records_%20cleaned%20file.xlsx)
 ├── sql
 │   ├── energy_cost_per_site.sql
 │   ├── diesel_vs_solar_analysis.sql
