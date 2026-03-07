@@ -24,35 +24,59 @@ Which sites are overly dependent on diesel generators?
 How much cost reduction could be achieved through solar or hybrid energy adoption?
 
 # Tools & Technologies
+
 Excel – Data cleaning, feature engineering, exploratory analysis
+
 SQL – Business queries and operational analytics
+
 Power BI – Interactive dashboards and forecasting
+
 # Key Analysis
+
 # The project evaluates:
+
 Energy cost distribution across telecom sites
+
 Diesel vs solar energy usage
+
 Impact of grid power availability on operational cost
+
 High-cost outlier sites requiring optimization
+
 Energy demand trends and short-term forecasts
 
 # Dashboard Highlights
+
 # Power BI dashboards provide:
+
 Energy Cost Overview – Total cost, cost per site, and emissions
+
 Diesel vs Solar Analysis – Energy source mix across regions
+
 High-Cost Site Detection – Outlier identification using cost per kWh
+
 Energy Demand Forecasting – Predictive analysis of future consumption
 
 # Key Insights
+
 Sites with less than 8 hours of grid availability show 35–50% higher energy costs.
+
 Hybrid and solar-assisted sites reduce diesel consumption by up to 40%.
+
 15% of telecom sites account for nearly 45% of total energy costs, indicating strong opportunities for targeted optimization.
 
 # Business Impact
+
 This analysis demonstrates how data-driven energy management can help telecom operators:
+
 Reduce diesel dependency
+
 Lower operational expenditure
+
 Improve sustainability performance
+
 Optimize power source planning for tower infrastructure
 
 # Dataset
+
 Telecom Tower Energy Consumption Dataset (Public dataset from Hugging Face).
