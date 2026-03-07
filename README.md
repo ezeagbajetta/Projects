@@ -98,20 +98,24 @@ Telecom Tower Energy Consumption Dataset (Public dataset from Hugging Face).
 # [README.md](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/README.md)
 # data
 [telecom_energy_raw.csv](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/e4cd31171c7a65ce1cd16dac3483d51b719b6e26/tower_energy_consumption_records_rawfile.csv)
+
 [telecom_energy_cleaned.xlsx](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/41fc0ac45d2220ae29d1621c3934ea96ea31d0fd/tower_energy_consumption_records_%20cleaned%20file.xlsx)
-├── sql
-│   ├── energy_cost_per_site.sql
-│   ├── diesel_vs_solar_analysis.sql
-│   ├── high_cost_sites.sql
-│   ├── grid_availability_impact.sql
-│   └── monthly_energy_trend.sql
-├── dashboards
-│   └── telecom_energy_dashboard.pbix
-├── visuals
-│   ├── energy_cost_overview.png
-│   ├── diesel_vs_solar_analysis.png
-│   ├── high_cost_outliers.png
-│   └── energy_forecast.png
-└── documentation
-    └── project_methodology.md
+# SQL
+
+[sql](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/Telecom_energy.sql)
+
+# dashboards
+[telecom_energy_dashboard.pbix](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/Telecom_Energy_BI.pbix)
+
+# visuals
+[energy_cost_overview.png](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/Energy%20Cost%20overview%20dashboard.png)
+
+[diesel_vs_solar_analysis.png](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/Diesel%20VS%20Solar%20Analysis.png)
+
+[high_cost_outliers.png](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/High_Cost%20Outliers.png)
+
+[energy_demand_forecast.png](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/Energy%20demand%20Forecast.png)
+
+# documentation
+[project_methodology.pdf](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/Project%20Methodology_Energy%20Optimization.pdf)
 
