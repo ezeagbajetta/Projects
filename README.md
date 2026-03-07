@@ -94,11 +94,10 @@ Support Strategic Decision-Making – Use insights to plan capital allocation fo
 Telecom Tower Energy Consumption Dataset (Public dataset from Hugging Face).
 
 # Project Structure
-telecom-energy-optimization
-│
-├── [README.md](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/README.md)
-├── data
-│   ├── telecom_energy_raw.csv
+# telecom-energy-optimization
+# [README.md](https://github.com/ezeagbajetta/Energy_Consumption_Optimization/blob/2939eecf558879af8a5b109bb65d4315f49e7d7b/README.md)
+# data
+      telecom_energy_raw.csv
 │   └── telecom_energy_cleaned.xlsx
 ├── sql
 │   ├── energy_cost_per_site.sql
