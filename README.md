@@ -92,3 +92,27 @@ Support Strategic Decision-Making – Use insights to plan capital allocation fo
 # Dataset
 
 Telecom Tower Energy Consumption Dataset (Public dataset from Hugging Face).
+
+# Project Structure
+telecom-energy-optimization
+│
+├── README.md
+├── data
+│   ├── telecom_energy_raw.csv
+│   └── telecom_energy_cleaned.xlsx
+├── sql
+│   ├── energy_cost_per_site.sql
+│   ├── diesel_vs_solar_analysis.sql
+│   ├── high_cost_sites.sql
+│   ├── grid_availability_impact.sql
+│   └── monthly_energy_trend.sql
+├── dashboards
+│   └── telecom_energy_dashboard.pbix
+├── visuals
+│   ├── energy_cost_overview.png
+│   ├── diesel_vs_solar_analysis.png
+│   ├── high_cost_outliers.png
+│   └── energy_forecast.png
+└── documentation
+    └── project_methodology.md
+
